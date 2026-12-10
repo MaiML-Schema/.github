@@ -20,7 +20,7 @@ Projects in this organization include:
 - Schema documentation
 - Release preparation
 
-Officially released schema packages are published after review and validation.
+After review and validation, official schema releases are published on the [MaiML official download page](https://www.maiml.org/).
 
 ---
 
@@ -32,7 +32,7 @@ Please note that:
 
 - Schemas under development may change without notice.
 - Backward compatibility is evaluated during the review process.
-- Only reviewed and approved schema versions are considered official releases.([https://www.maiml.org/])
+- Only reviewed and approved schema versions are considered official releases.
 
 ---
 
