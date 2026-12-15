@@ -21,7 +21,7 @@ MaiML-Schemaは、MaiMLのXML Schemaを開発・管理するためのOrganizatio
 - スキーマドキュメントの整備
 - リリース前のレビュー・品質確認
 
-レビューと検証を経た正式版は、[MaiML公式ダウンロードページ](https://www.maiml.org/)で公開します。
+レビューと検証を経た正式版は、[MaiML公式ページ](https://www.maiml.org/schemas/)で公開します。
 
 ---
 
