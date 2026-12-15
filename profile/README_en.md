@@ -20,7 +20,7 @@ Projects in this organization include:
 - Schema documentation
 - Release preparation
 
-After review and validation, official schema releases are published on the [MaiML official download page](https://www.maiml.org/).
+After review and validation, official schema releases are published on the [MaiML official page](https://www.maiml.org/schemas/).
 
 ---
 
